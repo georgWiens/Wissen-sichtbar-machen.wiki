@@ -2,11 +2,11 @@
 Willkommen in der Bau-Dokumentation!  
 
 Dieses Wiki beschreibt Schritt für Schritt, wie ein solides Hausfundament erstellt wird.  
-*(Hinweis: Diese Informationen ersetzen keine fachliche Beratung – für ein echtes Bauprojekt unbedingt Statiker und Fachbetriebe einbeziehen!)*  
+
 
 ---
 
-## 📑 Inhaltsverzeichnis
+# 📑 > Inhaltsverzeichnis
 - [[Projektübersicht]]
 - [[Baugrund]]
 - [[Fundament gießen]]
@@ -27,11 +27,11 @@ Kurze Einführung zum Projekt:
 
 # Baugrund
 Informationen zum Baugrund:  
-- Bodenanalyse durchführen (Tragfähigkeit, Grundwasserstand)  
+- Bodenanalyse durchführen (Tragfähigkeit, Grundwasserstand) 
 - Frosttiefe berücksichtigen  
 - Eventuell Boden verbessern (verdichten, Kies einbringen)  
 
----
+--
 
 # Fundament gießen
 Schritt-für-Schritt-Anleitung zum Fundament gießen:  
