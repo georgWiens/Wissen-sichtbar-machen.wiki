@@ -1,1 +1,3 @@
-hallo
+- Bodenanalyse durchführen (Tragfähigkeit, Grundwasserstand) 
+- Frosttiefe berücksichtigen  
+- Eventuell Boden verbessern (verdichten, Kies einbringen)  
