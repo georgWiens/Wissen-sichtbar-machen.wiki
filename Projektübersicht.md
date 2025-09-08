@@ -1,2 +1,4 @@
+Kurze Einführung zum Projekt:
 
-Hallo
+# Ziel: stabiles und langlebiges Fundament für ein Wohnhaus
+# Anforderungen: Statik beachten, Frostschutz, Feuchtigkeitsschutz
