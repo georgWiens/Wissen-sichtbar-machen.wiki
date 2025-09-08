@@ -7,14 +7,14 @@ Dieses Wiki beschreibt Schritt für Schritt, wie ein solides Hausfundament erste
 ---
 
 # 📑 > Inhaltsverzeichnis
-- [[Projektübersicht]]
-- [[Baugrund]]
-- [[Fundament gießen]]
-- [[Bewehrungsarten]]
-- [[Betonmischung]]
-- [[Nachbehandlung]]
-- [[Werkzeuge und Materialien]]
-- [[FAQ]]
+1. [[Projektübersicht]]
+2. [[Baugrund]]
+3. [[Fundament gießen]]
+4. [[Bewehrungsarten]]
+5. [[Betonmischung]]
+6. [[Nachbehandlung]]
+7. [[Werkzeuge und Materialien]]
+8. [[FAQ]]
 
 ---
 
